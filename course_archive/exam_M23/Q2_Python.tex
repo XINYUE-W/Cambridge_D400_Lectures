@@ -1,0 +1,141 @@
+ \question Python (30 marks total)
+
+ \begin{parts}
+  \part Short answer questions
+
+  \begin{subparts}
+   % \subpart What is the difference between a list and a tuple?
+   % \marks{1}
+
+   % \subpart What do we mean by `overflow', and which basic python types will do it?
+   % \marks{1}
+   
+   % \subpart What is the difference between the following operations:
+   % \begin{lstlisting}[language=python]
+   % 5/2 and 5//2
+   % 5**2 and 5^2
+   % \end{lstlisting}
+   % \marks{1}
+
+   \subpart $0.1 + 0.2 == 0.3$ evaluates to False. Why?
+   \marks{1}
+
+   \subpart What is the difference between a `deep' and `shallow' copy for a list and why can't we just do:
+   \begin{lstlisting}[language=python]
+   list2 = list1
+   \end{lstlisting}
+   \marks{2}
+
+   \subpart What could go wrong with this function definition and how can we fix it?
+   \begin{lstlisting}[language=python]
+   def (x,A=[]):
+    A.append(x)
+    return A
+   \end{lstlisting}
+   \marks{2}
+
+   \subpart Why is the following function definition invalid?  
+   \begin{lstlisting}[language=python]
+   def function(**kwargs,  *args):
+   \end{lstlisting}
+   \marks{1}
+   
+   \subpart Why will the following code produce an error?
+   \begin{lstlisting}[language=python]
+kwargs = {'a':1, 'b':2, 'c':3, 'd':4, 'e':5}
+def function(c=3, **kwargs):
+ ...
+function(2,**kwargs)
+   \end{lstlisting}
+   \marks{2}
+
+   \subpart What is the difference between the following two objects a and b?
+   \begin{lstlisting}[language=python]
+   a = [x**2 for x in range(100000000)]
+   b = (x**2 for x in range(100000000))
+   \end{lstlisting}
+   What issues might arise from using a?
+   \marks{2}
+  \end{subparts}
+
+
+  \part Long answer questions
+  \begin{subparts}
+   \subpart Explain the what modules and packages are in python.  Your answer should cover the difference between them, how they are correctly imported, and how you should use them to structure your projects.
+   \marks{5}
+
+   \subpart Explain why you should use NUMPY for array calculations. Your answer should cover the following concepts:
+   \begin{itemize}
+    \item Typing
+    \item Elementwise operations
+    \item Broadcasting
+   \end{itemize}
+   \marks{5}
+
+   % \subpart Why does MatPlotLib have 2 interfaces?  What are they and what are the differences between them? What are the advantages and disadvantages of each?
+   % \marks{5}
+
+   \subpart Explain the what classes are in python and how they work.  Your answer should cover the following concepts:
+   \begin{itemize}
+    \item Special Methods
+    \item Inheritance
+    \item Polymorphism
+   \end{itemize}
+   \marks{5}
+
+   \subpart Explain what decorators are in python.  Your answer should cover what they are, how they work, and why they are useful.
+   \marks{5}
+  \end{subparts}
+  
+ \end{parts}
+
+ 
+
+ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+ % Here is the answer (will only print if \showanswerstrue is provided)   %
+ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+ \answer
+ 
+ \begin{parts}
+  \part Short answer questoins
+
+  \begin{subparts}
+   \subpart Floating point arithmetic is not exact on computers
+
+   \subpart list1 = list2 just makes the variables point to the same data structure.  Copy creates a new data structure but this is only a shallow copy which does not duplicate any data structures in the list.  Deep copy will duplicate all data structres in the list at all levels.
+
+   \subpart A=[] is created when the file is defined and used for all subsequent calls.   To fix we have to use A=None then use 
+
+   \begin{lstlisting}[language=python]
+   if A is None:
+    A=[]
+   \end{lstlisting}
+
+   \subpart args must come before kwargs
+
+   \subpart c is defined in both the optional arguments and the kwargs causing a confict.
+
+   \subpart a is a list and b is a generator.  lists are explicitly created but generators are only instructions for creating a list.  Using A will use significant memory so should be avoided unless this is required.
+  
+  \end{subparts}
+
+  \part Long answer questoins
+
+  \begin{subparts}
+
+   \subpart Modules are files with data and functions.   Packages are folders containing multiple modules and which contain a \_\_init\_\_.py file (which may be blank).  Modules can be imported using "import filename as short" provided they are in the same folder.Packages are imported using "from package import module as short" where package is the folder name. Modules should be used for data and functions with a tightly defined purpose. Packages should be used for collections of modules with a similar purpose.  Packages should be used when the modules may be use in other codes.
+
+   \subpart NUMPY is a wrapper for FORTRAN intrinsic array operations.  They are more efficient at they store the data in a contiguous form which is why they require a type to be specified.  NUMPY also provided access to elementwise operators which can efficiently apply operations to all elements of an array without requiring loops.  Broadcasting allows arrays of different dimensions to apply elementwise operations by increasing the dimension of the arrays to match.
+
+   \subpart MatPlotLib has two interfaces as it was originally designed to replicate Matlab's plotting functions which are not object orientated.  To remedy this a second object orientated interface was added later as the first is "non-pythonic".  The object orientated interface creates plot objects which are acted on with associated methods.  The Matlab interface has functions which act on the last created plot.  The object interface allows greater control over which plot is being acted on as it is explicit when the method is called.
+
+   \subpart In python a class is a data structure with combined both data and the methods which act on them together.  They can be augmented with special methods which are identifiable with the \_\_command\_\_ format.  These define how the class should interface with standard commands like print, len, etc.. and standard operations like +,-,*,-.  Classes can be created with parent classes from which they can inherit methods and data structures, classes can have both multiple parents and multiple children.  If functions are created with standard names then multiple different classes can be acted on together with the same command, this is called Polymorphisim.
+
+   \subpart Decorators are functions that modify functions.  In python they have a syntactical shorthand which is @decorator\_name which appear above the function definition to be modified.  They are useful for applying modifications to large numbers of functions easily for example adding debug info, caching, or timing.
+
+  \end{subparts}
+
+ \end{parts}
+
+
+ \endanswer

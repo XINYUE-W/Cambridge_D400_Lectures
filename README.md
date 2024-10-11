@@ -3,7 +3,7 @@
 
 ## Lecture 1: Getting started
 
-We present the course and the syllabus, material, and workflow:
+We present the course and the syllabus, material, workflow, and basic terminal commands:
 
 - [readthedocs](https://researchcomputing.readthedocs.io/en/latest/material/lecture1/notebook.html)
 

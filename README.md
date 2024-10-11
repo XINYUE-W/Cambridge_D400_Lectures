@@ -2,7 +2,7 @@
 
 Join our discord server! 
 
-[![Discord](https://img.shields.io/discord/<server-id>?label=Discord&logo=discord&style=for-the-badge)](https://discord.gg/bPgnnuYupc)
+[![Discord](https://img.shields.io/discord/1294406117211770934?label=Discord&logo=discord&style=for-the-badge)](https://discord.gg/bPgnnuYupc)
 
 
 ## Lecture 1: Getting started

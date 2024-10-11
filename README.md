@@ -4,6 +4,7 @@ Join our discord server!
 
 [![Discord](https://img.shields.io/discord/1294406117211770934?label=Discord&logo=discord&style=for-the-badge)](https://discord.gg/bPgnnuYupc)
 
+This will be used for us to share tips on software development, research computing, and HPC.
 
 ## Lecture 1: Getting started
 

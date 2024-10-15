@@ -20,5 +20,5 @@ We present the course and the syllabus, material, workflow, and basic terminal c
 We present the bash environment, environment variables, and how to modify them:
 - [readthedocs](https://researchcomputing.readthedocs.io/en/latest/material/lecture2/notebook.html)
 
-- [slides](https://docs.google.com/presentation/d/1tbZNoTGUR57ZMUXZJKNzKqIGc_76aWbjrCGZdAQGnp0/edit?usp=sharing)
+- [slides](https://docs.google.com/presentation/d/1tbZNoTGUR57ZMUXZJKNzKqIGc_76aWbjrCGZdAQGnp0/edit#slide=id.g30b619fbe3c_15_5)
 

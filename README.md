@@ -22,3 +22,11 @@ We present the bash environment, environment variables, and how to modify them:
 
 - [slides](https://docs.google.com/presentation/d/1tbZNoTGUR57ZMUXZJKNzKqIGc_76aWbjrCGZdAQGnp0/edit#slide=id.g30b619fbe3c_15_5)
 
+
+## Lecture 2: Knowing your environment (python)
+
+We present the python environment, virtual environments, and how to modify them:
+- [readthedocs](https://researchcomputing.readthedocs.io/en/latest/material/lecture2/notebook.html)
+
+- [slides](https://docs.google.com/presentation/d/1tbZNoTGUR57ZMUXZJKNzKqIGc_76aWbjrCGZdAQGnp0/edit#slide=id.g30c4b8bdff1_0_3)
+

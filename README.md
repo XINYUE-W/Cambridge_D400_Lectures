@@ -40,3 +40,9 @@ We present jupyter, jupter-lab and ipykernels:
 
 - [slides](https://docs.google.com/presentation/d/1tbZNoTGUR57ZMUXZJKNzKqIGc_76aWbjrCGZdAQGnp0/edit#slide=id.g30c4b8bdff1_0_3)
 
+## Part 3: Git
+
+We present git, branches, commits, pull requests, and how to collaborate with others:
+- [readthedocs](https://researchcomputing.readthedocs.io/en/latest/material/part3/notebook.html)
+
+- [slides](https://docs.google.com/presentation/d/1tbZNoTGUR57ZMUXZJKNzKqIGc_76aWbjrCGZdAQGnp0/edit?usp=sharing)

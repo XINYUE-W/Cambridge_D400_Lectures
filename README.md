@@ -8,7 +8,7 @@ This will be used for us to share tips on software development, research computi
 
 The core of the course is the [readthedocs](https://researchcomputing.readthedocs.io/en/latest/) page. 
 
-The slide deck for the course is [here](https://docs.google.com/presentation/d/1tbZNoTGUR57ZMUXZJKNzKqIGc_76aWbjrCGZdAQGnp0/edit?usp=sharing)
+The slide deck for the course is [here](https://docs.google.com/presentation/d/1tbZNoTGUR57ZMUXZJKNzKqIGc_76aWbjrCGZdAQGnp0/edit?usp=sharing).
 
 
 

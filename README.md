@@ -44,3 +44,9 @@ We present git, branches, commits, pull requests, and how to collaborate with ot
 
 We present how to build your own Python package:
 - [readthedocs](https://researchcomputing.readthedocs.io/en/latest/material/part4/notebook.html)
+
+
+## Part 5: Distributing your package
+
+We present how to distribute your package:
+- [readthedocs](https://researchcomputing.readthedocs.io/en/latest/material/part5/notebook.html)

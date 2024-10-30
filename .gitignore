@@ -8,3 +8,10 @@ ec1/example_class1.log
 ec1/example_class1.out
 ec1/example_class1.synctex.gz
 ec1/example_class1.tex
+ec2/example_class2.aux
+ec2/example_class2.fdb_latexmk
+ec2/example_class2.fls
+ec2/example_class2.log
+ec2/example_class2.out
+ec2/example_class2.synctex.gz
+ec2/example_class2.tex

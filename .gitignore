@@ -1,6 +1,7 @@
 
 .DS_Store
 course_work
+C1exam
 ec1/example_class1.aux
 ec1/example_class1.fdb_latexmk
 ec1/example_class1.fls
@@ -16,3 +17,4 @@ ec2/example_class2.out
 ec2/example_class2.synctex.gz
 ec2/example_class2.tex
 ec2/.ipynb_checkpoints/ec2_solutions-checkpoint.ipynb
+bkp/
